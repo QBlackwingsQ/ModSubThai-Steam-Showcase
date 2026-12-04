@@ -1,6 +1,69 @@
 {
-  "total_count": 1437,
+  "total_count": 1444,
   "items": [
+    {
+      "appid": "1351630",
+      "name": "Ys IX: Monstrum Nox",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1351630/header_292x136.jpg?t=1770428482",
+      "desc": "$59.99 Recommended December 4 Mod ภาษาไทย Ys IX: Monstrum Nox\nโหลดได้ที่ : stamp789.github.io/mee-game-kor-pla",
+      "url": "https://stamp789.github.io/mee-game-kor-pla",
+      "type": "RecommendedDecember 4",
+      "price": "฿1,100.00"
+    },
+    {
+      "appid": "755500",
+      "name": "ONE PIECE World Seeker",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/755500/header_292x136.jpg?t=1701311545",
+      "desc": "$59.99 Recommended December 4 Mod ภาษาไทย ONE PIECE World Seeker\nโหลดได้ที่ : modthai-en0va.com",
+      "url": "https://modthai-en0va.com",
+      "type": "RecommendedDecember 4",
+      "price": "฿1,590.00"
+    },
+    {
+      "appid": "2396240",
+      "name": "SteamWorld Heist II",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2396240/header_292x136.jpg?t=1759330639",
+      "desc": "$29.99 Recommended December 4 Mod ภาษาไทย SteamWorld Heist II\nโหลดได้ที่ : www.mediafire.com/file/ww9opujm4fntn6a/SteamWorld_Heist_2_Thai_mod.zip",
+      "url": "https://www.mediafire.com/file/ww9opujm4fntn6a/SteamWorld_Heist_2_Thai_mod.zip",
+      "type": "RecommendedDecember 4",
+      "price": "฿590.00"
+    },
+    {
+      "appid": "322190",
+      "name": "SteamWorld Heist",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322190/header_292x136.jpg?t=1726132166",
+      "desc": "-90% $14.99 $1.49 90% off. $14.99 normally, discounted to $1.49 Recommended December 4 Mod ภาษาไทย SteamWorld Heist\nโหลดได้ที่ : www.mediafire.com/file/9svv9x4lfizwrwp/SteamWorld_Heist_1_Thai_mod.zip",
+      "url": "https://www.mediafire.com/file/9svv9x4lfizwrwp/SteamWorld_Heist_1_Thai_mod.zip",
+      "type": "RecommendedDecember 4",
+      "price": "-90% ฿23.90"
+    },
+    {
+      "appid": "2287330",
+      "name": "Empire of the Ants",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2287330/header_292x136.jpg?t=1776352325",
+      "desc": "$39.99 Recommended December 4 Mod ภาษาไทย Empire of the Ants\nโหลดได้ที่ : www.nexusmods.com/empireoftheants/mods/2",
+      "url": "https://www.nexusmods.com/empireoftheants/mods/2",
+      "type": "RecommendedDecember 4",
+      "price": "฿749.00"
+    },
+    {
+      "appid": "1025600",
+      "name": "Battle Realms: Zen Edition",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1025600/header_292x136.jpg?t=1739493630",
+      "desc": "$14.99 Recommended December 4 Mod ภาษาไทย Battle Realms: Zen Edition\nโหลดได้ที่ : www.nexusmods.com/battlerealmszenedition/mods/13",
+      "url": "https://www.nexusmods.com/battlerealmszenedition/mods/13",
+      "type": "RecommendedDecember 4",
+      "price": "฿315.00"
+    },
+    {
+      "appid": "3669620",
+      "name": "Warhammer Survivors",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669620/dc61fccdeec6b05a58fbcdd7b1d0bbbe1f6999ea/header_292x136.jpg?t=1796115980",
+      "desc": "$7.99 Recommended December 4 Mod ภาษาไทย Warhammer Survivors\nโหลดได้ที่ : www.nexusmods.com/warhammersurvivors/mods/17",
+      "url": "https://www.nexusmods.com/warhammersurvivors/mods/17",
+      "type": "RecommendedDecember 4",
+      "price": "฿165.00"
+    },
     {
       "appid": "2340130",
       "name": "Ground Zero",
@@ -14,7 +77,7 @@
       "appid": "3418570",
       "name": "Summer Pockets REFLECTION BLUE",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3418570/3ecfde9ce2b88e00514a2986a5e8b8fc91b37420/header_292x136.jpg?t=1756793980",
-      "desc": "$49.99 Recommended December 3 Mod ภาษาไทย Summer Pockets REFLECTION BLUE\nโหลดได้ที่ : oil333.github.io/thai-mods",
+      "desc": "$49.99 Recommended December 3 Mod ภาษาไทย Summer Pockets REFLECTION BLUE\nโหลดได้ที่ : oil333.github.io/thai-mods\nหรือ modspace.syliz.net",
       "url": "https://oil333.github.io/thai-mods",
       "type": "RecommendedDecember 3",
       "price": "฿899.00"
@@ -31,7 +94,7 @@
     {
       "appid": "2272360",
       "name": "Warhammer 40,000: Dawn of War IV",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header_292x136.jpg?t=1796317720",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header_292x136.jpg?t=1796390072",
       "desc": "Live $59.99 Recommended December 3 Mod ภาษาไทย Warhammer 40,000: Dawn of War IV\nโหลดได้ที่ : www.nexusmods.com/warhammer40000dawnofwariv/mods/5",
       "url": "https://www.nexusmods.com/warhammer40000dawnofwariv/mods/5",
       "type": "RecommendedDecember 3",
@@ -166,7 +229,7 @@
     {
       "appid": "2681030",
       "name": "Outbound",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2681030/e09b76f30f1f45a50674d10b53fd9f11b0364cef/header_292x136_alt_assets_4.jpg?t=1796312012",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2681030/e09b76f30f1f45a50674d10b53fd9f11b0364cef/header_292x136_alt_assets_4.jpg?t=1796396965",
       "desc": "Live -30% $24.99 $17.49 30% off. $24.99 normally, discounted to $17.49 Recommended December 2 Mod ภาษาไทย Outbound\nโหลดได้ที่ : matareal-modthai.vercel.app",
       "url": "https://matareal-modthai.vercel.app",
       "type": "RecommendedDecember 2",
@@ -203,10 +266,10 @@
       "appid": "3525790",
       "name": "PAW Patrol™: Dino World",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3525790/22a983742995beba253cfd2910eaaaae937b193a/header_292x136.jpg?t=1795432935",
-      "desc": "-20% $39.99 $31.99 20% off. $39.99 normally, discounted to $31.99 Recommended December 2 Mod ภาษาไทย PAW Patrol™: Dino World\nโหลดได้ที่ : matareal-modthai.vercel.app",
+      "desc": "$39.99 Recommended December 2 Mod ภาษาไทย PAW Patrol™: Dino World\nโหลดได้ที่ : matareal-modthai.vercel.app",
       "url": "https://matareal-modthai.vercel.app",
       "type": "RecommendedDecember 2",
-      "price": "-20% ฿575.20"
+      "price": "฿719.00"
     },
     {
       "appid": "2483190",
@@ -230,10 +293,10 @@
       "appid": "1299690",
       "name": "Gori: Cuddly Carnage",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1299690/header_292x136.jpg?t=1795173843",
-      "desc": "$21.99 Recommended December 2 Mod ภาษาไทย Gori: Cuddly Carnage\nโหลดได้ที่ : matareal-modthai.vercel.app",
+      "desc": "-69% $21.99 $6.81 69% off. $21.99 normally, discounted to $6.81 Recommended December 2 Mod ภาษาไทย Gori: Cuddly Carnage\nโหลดได้ที่ : matareal-modthai.vercel.app",
       "url": "https://matareal-modthai.vercel.app",
       "type": "RecommendedDecember 2",
-      "price": "฿435.58"
+      "price": "-69% ฿135.02"
     },
     {
       "appid": "3433110",
@@ -625,7 +688,7 @@
     {
       "appid": "4990940",
       "name": "PC Store Together",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4990940/ed4ad9ac6b819d4ea1a94ea3cbfdc919713ab0da/header_292x136.jpg?t=1796060965",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4990940/ed4ad9ac6b819d4ea1a94ea3cbfdc919713ab0da/header_292x136.jpg?t=1796408252",
       "desc": "$12.99 Recommended November 26 Mod ภาษาไทย PC Store Together\nโหลดได้ที่ : thai-mods.vercel.app",
       "url": "https://thai-mods.vercel.app",
       "type": "RecommendedNovember 26",
@@ -1652,10 +1715,10 @@
       "appid": "1672810",
       "name": "MIO: Memories in Orbit",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672810/header_292x136.jpg?t=1788253232",
-      "desc": "-30% $19.99 $13.99 30% off. $19.99 normally, discounted to $13.99 Recommended November 5 Mod ภาษาไทย MIO: Memories in Orbit\nโหลดได้ที่ : mrt-game-studio.itch.io Watch the full review [youtu.be]",
+      "desc": "$19.99 Recommended November 5 Mod ภาษาไทย MIO: Memories in Orbit\nโหลดได้ที่ : mrt-game-studio.itch.io Watch the full review [youtu.be]",
       "url": "https://itch.io",
       "type": "RecommendedNovember 5",
-      "price": "-30% ฿343.00"
+      "price": "฿490.00"
     },
     {
       "appid": "3591180",
@@ -1745,7 +1808,7 @@
       "desc": "$39.99 Recommended November 3 Mod ภาษาไทย Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles\nโหลดได้ที่ : www.nexusmods.com/demonslayerthehinokamichronicles/mods/50",
       "url": "https://www.nexusmods.com/demonslayerthehinokamichronicles/mods/50",
       "type": "RecommendedNovember 3",
-      "price": "฿1,190.00"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "2552310",
@@ -1754,7 +1817,7 @@
       "desc": "$14.99 Recommended November 3 Mod ภาษาไทย Dungeon Inn\nโหลดได้ที่ : sites.google.com/view/modthaiyaklongplae",
       "url": "https://google.com/view/modthaiyaklongplae",
       "type": "RecommendedNovember 3",
-      "price": "฿295.00"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "205650",
@@ -1763,7 +1826,7 @@
       "desc": "-90% $19.99 $1.99 90% off. $19.99 normally, discounted to $1.99 Recommended November 3 Mod ภาษาไทย The Testament of Sherlock Holmes\nโหลดได้ที่ : www.nexusmods.com/thetestamentofsherlockholmes/mods/3",
       "url": "https://www.nexusmods.com/thetestamentofsherlockholmes/mods/3",
       "type": "RecommendedNovember 3",
-      "price": "-90% ฿54.90"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "2920220",
@@ -1772,16 +1835,16 @@
       "desc": "$24.99 Recommended November 3 Mod ภาษาไทย Terrible Lizards\nโหลดได้ที่ : www.nexusmods.com/terriblelizards/mods/7\nหรือ matareal-modthai.vercel.app",
       "url": "https://www.nexusmods.com/terriblelizards/mods/7",
       "type": "RecommendedNovember 3",
-      "price": "฿459.00"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "573100",
       "name": "Battlefleet Gothic: Armada 2",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/573100/header_292x136.jpg?t=1734021141",
-      "desc": "-80% $19.99 $3.99 80% off. $19.99 normally, discounted to $3.99 Recommended November 2 Mod ภาษาไทย Battlefleet Gothic: Armada 2\nโหลดได้ที่ : www.nexusmods.com/battlefleetgothicarmada2/mods/13",
+      "desc": "$19.99 Recommended November 2 Mod ภาษาไทย Battlefleet Gothic: Armada 2\nโหลดได้ที่ : www.nexusmods.com/battlefleetgothicarmada2/mods/13",
       "url": "https://www.nexusmods.com/battlefleetgothicarmada2/mods/13",
       "type": "RecommendedNovember 2",
-      "price": "-80% ฿98.00"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "3064040",
@@ -1790,7 +1853,7 @@
       "desc": "-30% $54.99 $38.49 30% off. $54.99 normally, discounted to $38.49 Recommended November 2 Mod ภาษาไทย Bluey's Happy Snaps\nโหลดได้ที่ : mrt-game-studio.itch.io Watch the full review [youtu.be]",
       "url": "https://itch.io",
       "type": "RecommendedNovember 2",
-      "price": "฿1,090.00"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "638650",
@@ -1799,7 +1862,7 @@
       "desc": "$19.99 Recommended November 2 Mod ภาษาไทย Sword Art Online Re: Hollow Fragment\nโหลดได้ที่ : www.nexusmods.com/swordartonlinerehollowfragment/mods/1 Watch the full review [youtu.be]",
       "url": "https://www.nexusmods.com/swordartonlinerehollowfragment/mods/1",
       "type": "RecommendedNovember 2",
-      "price": "฿289.00"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "1587130",
@@ -2299,7 +2362,7 @@
     {
       "appid": "974480",
       "name": "Echoes of Mystralia",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/974480/0e8b8eb2c38b4ec3f3cf0690a0643c4b5a314c86/header_292x136_alt_assets_2.jpg?t=1796311152",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/974480/0e8b8eb2c38b4ec3f3cf0690a0643c4b5a314c86/header_292x136_alt_assets_2.jpg?t=1796398881",
       "desc": "Live -20% $19.99 $15.99 20% off. $19.99 normally, discounted to $15.99 Recommended October 23 Mod ภาษาไทย Echoes of Mystralia\nโหลดได้ที่ : www.nexusmods.com/echoesofmystralia/mods/1",
       "url": "https://www.nexusmods.com/echoesofmystralia/mods/1",
       "type": "RecommendedOctober 23",
@@ -2362,7 +2425,7 @@
     {
       "appid": "3259780",
       "name": "FINAL FANTASY RESONANCE",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3259780/710da43babb2043f9f6ad0e50023e31167d94708/header_292x136.jpg?t=1793984485",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3259780/710da43babb2043f9f6ad0e50023e31167d94708/header_292x136.jpg?t=1796385715",
       "desc": "$49.99 Recommended October 22 Mod ภาษาไทย Final Fantasy Resonance\nโหลดได้ที่ : mrt-game-studio.itch.io\nหรือ www.nexusmods.com/finalfantasyresonance/mods/190\nและพากย์ไทย www.nexusmods.com/finalfantasyresonance/mods/41 Watch the full review [www.youtube.com]",
       "url": "https://itch.io",
       "type": "RecommendedOctober 22",
@@ -2498,7 +2561,7 @@
       "appid": "1915550",
       "name": "Nemesis: Lockdown",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1915550/header_292x136.jpg?t=1724323885",
-      "desc": "$24.99 Recommended October 20 Mod ภาษาไทย Nemesis: Lockdown\nแปลไทย+พากย์ไทย โหลดได้ที่ : 100วันพันบอร์ด.com",
+      "desc": "-70% $24.99 $7.49 70% off. $24.99 normally, discounted to $7.49 Recommended October 20 Mod ภาษาไทย Nemesis: Lockdown\nแปลไทย+พากย์ไทย โหลดได้ที่ : 100วันพันบอร์ด.com",
       "url": "https://store.steampowered.com/app/1915550/",
       "type": "RecommendedOctober 20",
       "price": "ฟรี / Mod"
@@ -2641,7 +2704,7 @@
     {
       "appid": "2624870",
       "name": "Life is Strange: Reunion",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2624870/09c486f1ebf7c30ebf3abf5df054833b03c3367d/header_292x136.jpg?t=1777999087",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2624870/09c486f1ebf7c30ebf3abf5df054833b03c3367d/header_292x136.jpg?t=1796388068",
       "desc": "$39.99 Recommended October 19 Mod ภาษาไทย Life is strange Reunion\nโหลดได้ที่ : www.nexusmods.com/lifeisstrangereunion/mods/78",
       "url": "https://www.nexusmods.com/lifeisstrangereunion/mods/78",
       "type": "RecommendedOctober 19",
@@ -2857,8 +2920,8 @@
     {
       "appid": "3496000",
       "name": "Ship, Inc.",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3496000/d1feb892b127dda2e907f14635d636cc0d3d87c4/header_292x136.jpg?t=1795369280",
-      "desc": "$9.99 Recommended October 17 Mod ภาษาไทย Ship, Inc.\nโหลดได้ที่ : sites.google.com/view/plaehailen",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3496000/d1feb892b127dda2e907f14635d636cc0d3d87c4/header_292x136.jpg?t=1796400491",
+      "desc": "-55% $9.99 $4.49 55% off. $9.99 normally, discounted to $4.49 Recommended October 17 Mod ภาษาไทย Ship, Inc.\nโหลดได้ที่ : sites.google.com/view/plaehailen",
       "url": "https://google.com/view/plaehailen",
       "type": "RecommendedOctober 17",
       "price": "ฟรี / Mod"
@@ -3046,7 +3109,7 @@
     {
       "appid": "2552430",
       "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2552430/header_292x136.jpg?t=1791479393",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2552430/header_292x136.jpg?t=1796385773",
       "desc": "$39.99 Recommended October 15 Mod ภาษาไทย Kingdom Hearts Final Mix\nโหลดได้ที่ : www.nexusmods.com/kingdomheartsfinalmix/mods/280",
       "url": "https://www.nexusmods.com/kingdomheartsfinalmix/mods/280",
       "type": "RecommendedOctober 15",
@@ -3334,7 +3397,7 @@
     {
       "appid": "2235200",
       "name": "Neon Abyss 2",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2235200/2bc551d4d2eb24fbbf890b7d8f62ac0cc4b1126c/header_292x136.jpg?t=1795680824",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2235200/2bc551d4d2eb24fbbf890b7d8f62ac0cc4b1126c/header_292x136.jpg?t=1796375170",
       "desc": "-20% $19.99 $15.99 20% off. $19.99 normally, discounted to $15.99 Recommended October 10 Mod ภาษาไทย Neon Abyss 2\nโหลดได้ที่ : www.nodnuattranslator.com",
       "url": "https://www.nodnuattranslator.com",
       "type": "RecommendedOctober 10",
@@ -3442,7 +3505,7 @@
     {
       "appid": "6880",
       "name": "Just Cause",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6880/header_292x136.jpg?t=1782912503",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6880/header_292x136.jpg?t=1796387729",
       "desc": "$6.99 Recommended October 10 Mod ภาษาไทย Just Cause\nโหลดได้ที่ : modthai-en0va.com",
       "url": "https://modthai-en0va.com",
       "type": "RecommendedOctober 10",
@@ -3614,7 +3677,7 @@
       "appid": "1230530",
       "name": "Atlas Fallen: Reign Of Sand",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1230530/header_292x136.jpg?t=1755090572",
-      "desc": "-80% $39.99 $7.99 80% off. $39.99 normally, discounted to $7.99 Recommended October 7 Mod ภาษาไทย Atlas Fallen\nโหลดได้ที่ : mrt-game-studio.itch.io",
+      "desc": "$39.99 Recommended October 7 Mod ภาษาไทย Atlas Fallen\nโหลดได้ที่ : mrt-game-studio.itch.io",
       "url": "https://itch.io",
       "type": "RecommendedOctober 7",
       "price": "ฟรี / Mod"
@@ -3748,7 +3811,7 @@
     {
       "appid": "669330",
       "name": "Mechabellum",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/669330/845165412668d8b6765b3fa19639ea7c5b1d892c/header_292x136_alt_assets_2.jpg?t=1796366789",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/669330/845165412668d8b6765b3fa19639ea7c5b1d892c/header_292x136_alt_assets_2.jpg?t=1796393599",
       "desc": "$14.99 Recommended October 3 Mod ภาษาไทย Mechabellum\nโหลดได้ที่ : drive.google.com/file/d/1bjcKS1n9Wsxi-amYSs8l4_avbnM8dEQu",
       "url": "https://google.com/file/d/1bjcKS1n9Wsxi-amYSs8l4_avbnM8dEQu",
       "type": "RecommendedOctober 3",
@@ -4019,7 +4082,7 @@
       "appid": "3014080",
       "name": "The Hundred Line -Last Defense Academy-",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3014080/header_292x136.jpg?t=1775101949",
-      "desc": "-30% $69.99 $48.99 30% off. $69.99 normally, discounted to $48.99 Recommended September 30 Mod ภาษาไทย The Hundred Line -Last Defense Academy\nโหลดได้ที่ : www.nexusmods.com/thehundredlinelastdefenseacademy/mods/20",
+      "desc": "$59.99 Recommended September 30 Mod ภาษาไทย The Hundred Line -Last Defense Academy\nโหลดได้ที่ : www.nexusmods.com/thehundredlinelastdefenseacademy/mods/20",
       "url": "https://www.nexusmods.com/thehundredlinelastdefenseacademy/mods/20",
       "type": "RecommendedSeptember 30",
       "price": "ฟรี / Mod"
@@ -4081,7 +4144,7 @@
     {
       "appid": "2455640",
       "name": "Romancing SaGa 2: Revenge of the Seven",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2455640/header_292x136.jpg?t=1777013886",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2455640/header_292x136.jpg?t=1796386400",
       "desc": "$49.99 Recommended September 29 Mod ภาษาไทย Romancing SaGa 2 Revenge of the Seven\nโหลดได้ที่ : mrt-game-studio.itch.io",
       "url": "https://itch.io",
       "type": "RecommendedSeptember 29",
@@ -4154,7 +4217,7 @@
       "appid": "2820820",
       "name": "Jotunnslayer: Hordes of Hel",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2820820/header_292x136.jpg?t=1789633603",
-      "desc": "Live $14.99 Recommended September 28 Mod ภาษาไทย Jotunnslayer Hordes of Hel\nโหลดได้ที่ : www.nexusmods.com/jotunnslayerhordesofhel/mods/1",
+      "desc": "$14.99 Recommended September 28 Mod ภาษาไทย Jotunnslayer Hordes of Hel\nโหลดได้ที่ : www.nexusmods.com/jotunnslayerhordesofhel/mods/1",
       "url": "https://www.nexusmods.com/jotunnslayerhordesofhel/mods/1",
       "type": "RecommendedSeptember 28",
       "price": "ฟรี / Mod"
@@ -4162,7 +4225,7 @@
     {
       "appid": "2642570",
       "name": "Pinball Storm: Lokanta",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2642570/header_292x136.jpg?t=1796292889",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2642570/header_292x136.jpg?t=1796402049",
       "desc": "-86% $5.99 $0.83 86% off. $5.99 normally, discounted to $0.83 Recommended September 28 Mod ภาษาไทย Pinball Storm Lokanta\nโหลดไดที่ : www.nexusmods.com/pinballstormlokanta/mods/1",
       "url": "https://www.nexusmods.com/pinballstormlokanta/mods/1",
       "type": "RecommendedSeptember 28",
@@ -4370,7 +4433,7 @@
       "appid": "612470",
       "name": "Bio Inc. Redemption",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/612470/header_292x136.jpg?t=1790968800",
-      "desc": "-92% $12.99 $1.03 92% off. $12.99 normally, discounted to $1.03 Recommended September 25 Mod ภาษาไทย Bio Inc. Redemption\nโหลดได้ที่ : www.nexusmods.com/bioincredemption/mods/2",
+      "desc": "$12.99 Recommended September 25 Mod ภาษาไทย Bio Inc. Redemption\nโหลดได้ที่ : www.nexusmods.com/bioincredemption/mods/2",
       "url": "https://www.nexusmods.com/bioincredemption/mods/2",
       "type": "RecommendedSeptember 25",
       "price": "ฟรี / Mod"
@@ -4478,7 +4541,7 @@
       "appid": "644830",
       "name": "The Surge 2",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/644830/header_292x136.jpg?t=1727794351",
-      "desc": "-90% $29.99 $2.99 90% off. $29.99 normally, discounted to $2.99 Recommended September 22 Mod ภาษาไทย The Surge 2\nโหลดได้ที่ : www.nexusmods.com/thesurge2/mods/12",
+      "desc": "$29.99 Recommended September 22 Mod ภาษาไทย The Surge 2\nโหลดได้ที่ : www.nexusmods.com/thesurge2/mods/12",
       "url": "https://www.nexusmods.com/thesurge2/mods/12",
       "type": "RecommendedSeptember 22",
       "price": "ฟรี / Mod"
@@ -4487,7 +4550,7 @@
       "appid": "378540",
       "name": "The Surge",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/378540/header_292x136.jpg?t=1727864911",
-      "desc": "-87% $14.99 $1.94 87% off. $14.99 normally, discounted to $1.94 Recommended September 22 Mod ภาษาไทย The Surge\nโหลดได้ที่ : www.nexusmods.com/thesurge/mods/12",
+      "desc": "$14.99 Recommended September 22 Mod ภาษาไทย The Surge\nโหลดได้ที่ : www.nexusmods.com/thesurge/mods/12",
       "url": "https://www.nexusmods.com/thesurge/mods/12",
       "type": "RecommendedSeptember 22",
       "price": "ฟรี / Mod"
@@ -4586,7 +4649,7 @@
       "appid": "1184370",
       "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1184370/header_292x136.jpg?t=1793719076",
-      "desc": "Live -80% $49.99 $9.99 80% off. $49.99 normally, discounted to $9.99 Recommended September 19 Mod ภาษาไทย Pathfinder: Wrath of the Righteous - Enhanced Edition\nโหลดได้ที่ : modthai-en0va.com",
+      "desc": "Live $19.99 Recommended September 19 Mod ภาษาไทย Pathfinder: Wrath of the Righteous - Enhanced Edition\nโหลดได้ที่ : modthai-en0va.com",
       "url": "https://modthai-en0va.com",
       "type": "RecommendedSeptember 19",
       "price": "ฟรี / Mod"
@@ -4901,7 +4964,7 @@
       "appid": "2473480",
       "name": "Tails of Iron 2: Whiskers of Winter",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2473480/header_292x136.jpg?t=1787324420",
-      "desc": "-70% $24.99 $7.49 70% off. $24.99 normally, discounted to $7.49 Recommended September 13 Mod ภาษาไทย Tails of Iron 2 Whiskers of Winter\nโหลดได้ที่ : mrt-game-studio.itch.io",
+      "desc": "$24.99 Recommended September 13 Mod ภาษาไทย Tails of Iron 2 Whiskers of Winter\nโหลดได้ที่ : mrt-game-studio.itch.io",
       "url": "https://itch.io",
       "type": "RecommendedSeptember 13",
       "price": "ฟรี / Mod"
@@ -4910,7 +4973,7 @@
       "appid": "1182900",
       "name": "A Plague Tale: Requiem",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1182900/header_292x136.jpg?t=1784712272",
-      "desc": "-75% $69.99 $17.49 75% off. $69.99 normally, discounted to $17.49 Recommended September 13 Mod ภาษาไทย A Plague Tale Requiem\nโหลดได้ที่ : www.nexusmods.com/aplaguetalerequiem/mods/52\nหรือ patreon.com/EASYMOD",
+      "desc": "$49.99 Recommended September 13 Mod ภาษาไทย A Plague Tale Requiem\nโหลดได้ที่ : www.nexusmods.com/aplaguetalerequiem/mods/52\nหรือ patreon.com/EASYMOD",
       "url": "https://www.nexusmods.com/aplaguetalerequiem/mods/52",
       "type": "RecommendedSeptember 13",
       "price": "ฟรี / Mod"
@@ -5278,7 +5341,7 @@
     {
       "appid": "3014320",
       "name": "OCTOPATH TRAVELER 0",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3014320/64e57769c968124451e35898eae64217f99bd9c4/header_292x136.jpg?t=1793265949",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3014320/64e57769c968124451e35898eae64217f99bd9c4/header_292x136.jpg?t=1796386254",
       "desc": "$49.99 Recommended September 4 Mod ภาษาไทย OCTOPATH TRAVELER 0\nโหลดได้ที่ : www.nexusmods.com/octopathtraveler0/mods/138",
       "url": "https://www.nexusmods.com/octopathtraveler0/mods/138",
       "type": "RecommendedSeptember 4",
@@ -5621,7 +5684,7 @@
       "appid": "360430",
       "name": "Mafia III: Definitive Edition",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/360430/header_292x136.jpg?t=1792623822",
-      "desc": "-80% $29.99 $5.99 80% off. $29.99 normally, discounted to $5.99 Recommended August 28 Mod ภาษาไทย Mafia III: Definitive Edition\nโหลดได้ที่ : www.nexusmods.com/mafia3definitiveedition/mods/72",
+      "desc": "$29.99 Recommended August 28 Mod ภาษาไทย Mafia III: Definitive Edition\nโหลดได้ที่ : www.nexusmods.com/mafia3definitiveedition/mods/72",
       "url": "https://www.nexusmods.com/mafia3definitiveedition/mods/72",
       "type": "RecommendedAugust 28",
       "price": "ฟรี / Mod"
@@ -5720,7 +5783,7 @@
       "appid": "601840",
       "name": "Griftlands",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601840/header_292x136.jpg?t=1790880986",
-      "desc": "$19.99 Recommended August 26 Mod ภาษาไทย Griftlands\nฏหลดได้ที่ : modthai-en0va.com",
+      "desc": "-70% $19.99 $5.99 70% off. $19.99 normally, discounted to $5.99 Recommended August 26 Mod ภาษาไทย Griftlands\nฏหลดได้ที่ : modthai-en0va.com",
       "url": "https://modthai-en0va.com",
       "type": "RecommendedAugust 26",
       "price": "ฟรี / Mod"
@@ -5927,7 +5990,7 @@
       "appid": "606880",
       "name": "GreedFall",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/606880/header_292x136.jpg?t=1786381206",
-      "desc": "-90% $34.99 $3.49 90% off. $34.99 normally, discounted to $3.49 Recommended August 21 Mod ภาษาไทย GreedFall\nโหลดได้ที่ : www.nexusmods.com/greedfall/mods/225",
+      "desc": "$34.99 Recommended August 21 Mod ภาษาไทย GreedFall\nโหลดได้ที่ : www.nexusmods.com/greedfall/mods/225",
       "url": "https://www.nexusmods.com/greedfall/mods/225",
       "type": "RecommendedAugust 21",
       "price": "ฟรี / Mod"
@@ -6269,7 +6332,7 @@
       "appid": "3098140",
       "name": "Crown and Adventure",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3098140/3d7ac21eccfc016e45a9fce90ffa1b62ee858da4/header_292x136.jpg?t=1775650578",
-      "desc": "-20% $19.99 $15.99 20% off. $19.99 normally, discounted to $15.99 Recommended August 14 Mod ภาษาไทย Crown and Adventure\nโหลดได้ที่ : www.facebook.com/profile.php?id=100067222307982",
+      "desc": "$19.99 Recommended August 14 Mod ภาษาไทย Crown and Adventure\nโหลดได้ที่ : www.facebook.com/profile.php?id=100067222307982",
       "url": "https://www.facebook.com/profile.php?id=100067222307982",
       "type": "RecommendedAugust 14",
       "price": "ฟรี / Mod"
@@ -6313,7 +6376,7 @@
     {
       "appid": "1155970",
       "name": "Roadwarden",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1155970/8e1bad5defe93d4dd6d31d8e89079eda8d857ea2/header_292x136_alt_assets_3.jpg?t=1796335338",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1155970/8e1bad5defe93d4dd6d31d8e89079eda8d857ea2/header_292x136_alt_assets_3.jpg?t=1796389383",
       "desc": "Live $10.99 Recommended August 14 Mod ภาษาไทย Roadwarden\nโหลดได้ที่ : modthai-en0va.com",
       "url": "https://modthai-en0va.com",
       "type": "RecommendedAugust 14",
@@ -6403,8 +6466,8 @@
     {
       "appid": "4369130",
       "name": "Chop Chop Inc.",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4369130/8bceabf2e3a7a845696baf18c09b377684d116ae/header_292x136.jpg?t=1794313699",
-      "desc": "$12.99 Recommended August 12 Mod ภาษาไทย Chop Chop Inc.\nโหลดได้ที่ : thai-mods.vercel.app",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4369130/38e4fbdd2a2a1878e31bee04bd0bc65101465eec/header_292x136_alt_assets_2.jpg?t=1796392760",
+      "desc": "-30% $12.99 $9.09 30% off. $12.99 normally, discounted to $9.09 Recommended August 12 Mod ภาษาไทย Chop Chop Inc.\nโหลดได้ที่ : thai-mods.vercel.app",
       "url": "https://thai-mods.vercel.app",
       "type": "RecommendedAugust 12",
       "price": "ฟรี / Mod"
@@ -6629,7 +6692,7 @@
       "appid": "1866180",
       "name": "Hooked on You: A Dead by Daylight Dating Sim™",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1866180/header_292x136.jpg?t=1682551072",
-      "desc": "$9.99 Recommended August 5 Mod ภาษาไทย Hooked on You: A Dead by Daylight Dating Sim \nโหลดได้ที่ : www.nexusmods.com/deadbydaylight/mods/75",
+      "desc": "-60% $9.99 $3.99 60% off. $9.99 normally, discounted to $3.99 Recommended August 5 Mod ภาษาไทย Hooked on You: A Dead by Daylight Dating Sim \nโหลดได้ที่ : www.nexusmods.com/deadbydaylight/mods/75",
       "url": "https://www.nexusmods.com/deadbydaylight/mods/75",
       "type": "RecommendedAugust 5",
       "price": "ฟรี / Mod"
@@ -6692,7 +6755,7 @@
       "appid": "1065310",
       "name": "Evil West",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1065310/header_292x136.jpg?t=1761845937",
-      "desc": "-80% $49.99 $9.99 80% off. $49.99 normally, discounted to $9.99 Recommended August 2 Mod ภาษาไทย Evil West\nโหลดได้ที่ : www.nexusmods.com/evilwest/mods/33",
+      "desc": "$49.99 Recommended August 2 Mod ภาษาไทย Evil West\nโหลดได้ที่ : www.nexusmods.com/evilwest/mods/33",
       "url": "https://www.nexusmods.com/evilwest/mods/33",
       "type": "RecommendedAugust 2",
       "price": "ฟรี / Mod"
@@ -6718,7 +6781,7 @@
     {
       "appid": "4594150",
       "name": "Sir, We Have an Orc Problem",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4594150/d8a7b3d55e3a2b42350732db0155fc2a9346c10b/header_292x136.jpg?t=1794931131",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4594150/d8a7b3d55e3a2b42350732db0155fc2a9346c10b/header_292x136.jpg?t=1796380755",
       "desc": "$9.99 Recommended August 1 Mod ภาษาไทย Sir, We Have an Orc Problem\nโหลดได้ที่ : github.com/mgprona/swhaop-thai-mod",
       "url": "https://github.com/mgprona/swhaop-thai-mod",
       "type": "RecommendedAugust 1",
@@ -6790,7 +6853,7 @@
     {
       "appid": "1113560",
       "name": "NieR Replicant™ ver.1.22474487139...",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1113560/header_292x136.jpg?t=1785182686",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1113560/header_292x136.jpg?t=1796386056",
       "desc": "$59.99 Recommended July 31 Mod ภาษาไทย NieR Replicant\nโหลดได้ที่ : modthai-en0va.com",
       "url": "https://modthai-en0va.com",
       "type": "RecommendedJuly 31",
@@ -6926,7 +6989,7 @@
       "appid": "1928980",
       "name": "Nightingale",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1928980/header_292x136.jpg?t=1769102593",
-      "desc": "-75% $29.99 $7.49 75% off. $29.99 normally, discounted to $7.49 Recommended July 25 Mod ภาษาไทย Nightingale\nโหลดได้ที่ : www.facebook.com/profile.php?id=100067222307982",
+      "desc": "$29.99 Recommended July 25 Mod ภาษาไทย Nightingale\nโหลดได้ที่ : www.facebook.com/profile.php?id=100067222307982",
       "url": "https://www.facebook.com/profile.php?id=100067222307982",
       "type": "RecommendedJuly 25",
       "price": "ฟรี / Mod"
@@ -7025,7 +7088,7 @@
       "appid": "1272160",
       "name": "The Life and Suffering of Sir Brante",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1272160/header_292x136.jpg?t=1784827333",
-      "desc": "$19.99 Recommended July 23 Mod ภาษาไทย The Life and Suffering of Sir Brante\nโหลดได้ที่ : modthai-en0va.com",
+      "desc": "-70% $19.99 $5.99 70% off. $19.99 normally, discounted to $5.99 Recommended July 23 Mod ภาษาไทย The Life and Suffering of Sir Brante\nโหลดได้ที่ : modthai-en0va.com",
       "url": "https://modthai-en0va.com",
       "type": "RecommendedJuly 23",
       "price": "ฟรี / Mod"
@@ -7034,7 +7097,7 @@
       "appid": "2936290",
       "name": "The Life and Suffering of Prince Jerian",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2936290/07af765e1cc1f571cd94303a2e9cd8e81ff71b4b/header_292x136.jpg?t=1788793680",
-      "desc": "$24.99 Recommended July 23 Mod ภาษาไทย The Life and Suffering of Prince Jerian\nโหลดได้ที่ : modthai-en0va.com",
+      "desc": "-30% $24.99 $17.49 30% off. $24.99 normally, discounted to $17.49 Recommended July 23 Mod ภาษาไทย The Life and Suffering of Prince Jerian\nโหลดได้ที่ : modthai-en0va.com",
       "url": "https://modthai-en0va.com",
       "type": "RecommendedJuly 23",
       "price": "ฟรี / Mod"
@@ -7151,7 +7214,7 @@
       "appid": "492230",
       "name": "Space Hulk: Tactics (Classic)",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/492230/d0f86f84dbc4b8cf323ac523ef0e15b115f6c9f2/header_292x136.jpg?t=1778836516",
-      "desc": "-90% $14.99 $1.49 90% off. $14.99 normally, discounted to $1.49 Recommended July 21 Mod ภาษาไทย Space Hulk: Tactics\nโหลดได้ที่ : www.nexusmods.com/spacehulktactics/mods/4",
+      "desc": "$14.99 Recommended July 21 Mod ภาษาไทย Space Hulk: Tactics\nโหลดได้ที่ : www.nexusmods.com/spacehulktactics/mods/4",
       "url": "https://www.nexusmods.com/spacehulktactics/mods/4",
       "type": "RecommendedJuly 21",
       "price": "ฟรี / Mod"
@@ -7367,7 +7430,7 @@
       "appid": "666150",
       "name": "Prehistoric Kingdom",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/666150/0ee19480f30b74c8173a510d44f9815b9aa00979/header_292x136.jpg?t=1792601341",
-      "desc": "-25% $29.99 $22.49 25% off. $29.99 normally, discounted to $22.49 Recommended July 18 Mod ภาษาไทย Prehistoric Kingdom\nโหลดได้ที่ : www.nexusmods.com/prehistorickingdom/mods/12",
+      "desc": "$29.99 Recommended July 18 Mod ภาษาไทย Prehistoric Kingdom\nโหลดได้ที่ : www.nexusmods.com/prehistorickingdom/mods/12",
       "url": "https://www.nexusmods.com/prehistorickingdom/mods/12",
       "type": "RecommendedJuly 18",
       "price": "ฟรี / Mod"
@@ -7582,7 +7645,7 @@
     {
       "appid": "3690030",
       "name": "The Last Gas Station",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3690030/bbd47a9bb349ab11b529e0ad13ac31423b1a64ca/header_292x136.jpg?t=1795683216",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3690030/8a63f31092685aca91c38a26ca1607b173f6c4be/header_292x136.jpg?t=1796379488",
       "desc": "Live $13.99 Recommended July 9 Mod ภาษาไทย The Last Gas Station\nโหลได้ที่ : sites.google.com/view/modthaiyaklongplae",
       "url": "https://google.com/view/modthaiyaklongplae",
       "type": "RecommendedJuly 9",
@@ -7726,7 +7789,7 @@
     {
       "appid": "2697000",
       "name": "The Legend of Khiimori",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2697000/c2641709fa4e71fe721444e3edec445723b1788f/header_292x136_alt_assets_7.jpg?t=1796032336",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2697000/58512e9ea2f796098e09e6edae8315258259ccc8/header_292x136.jpg?t=1796032336",
       "desc": "$29.99 Recommended July 5 Mod ภาษาไทย The Legend of Khiimori\nโหลดได้ที่ : https://steamcommunity.com/groups/AzuNyanMoeChanModThai/discussions/0/806845425982318767",
       "url": "https://steamcommunity.com/groups/AzuNyanMoeChanModThai/discussions/0/806845425982318767",
       "type": "RecommendedJuly 5",
@@ -7807,7 +7870,7 @@
     {
       "appid": "3483510",
       "name": "The Adventures of Elliot: The Millennium Tales",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3483510/3c96b19255b69aa9b2e131dda3e19d622b0d6562/header_292x136.jpg?t=1796353561",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3483510/3c96b19255b69aa9b2e131dda3e19d622b0d6562/header_292x136.jpg?t=1796386534",
       "desc": "$59.99 Recommended July 5 Mod ภาษาไทย The Adventures of Elliot: The Millennium Tales\nเสียงพากย์ไทย www.nexusmods.com/theadventuresofelliotthemilleniumtales/mods/17 Watch the full review [www.youtube.com]",
       "url": "https://www.nexusmods.com/theadventuresofelliotthemilleniumtales/mods/17",
       "type": "RecommendedJuly 5",
@@ -7879,8 +7942,8 @@
     {
       "appid": "2070270",
       "name": "Cloudheim",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2070270/ca65821c148f2447ef585264276523249688b774/header_292x136.jpg?t=1790750119",
-      "desc": "$29.99 Recommended June 20 Mod ภาษาไทยเกม Cloudheim\nโหลดได้ที่ : sites.google.com/view/modthaiyaklongplae",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2070270/4ee041604f6c2e60ee81b88aaccb2f268c0f1618/header_292x136_alt_assets_10.jpg?t=1796406262",
+      "desc": "-34% $29.99 $19.79 34% off. $29.99 normally, discounted to $19.79 Recommended June 20 Mod ภาษาไทยเกม Cloudheim\nโหลดได้ที่ : sites.google.com/view/modthaiyaklongplae",
       "url": "https://google.com/view/modthaiyaklongplae",
       "type": "RecommendedJune 20",
       "price": "ฟรี / Mod"
@@ -8240,7 +8303,7 @@
       "appid": "3548580",
       "name": "Chill with You : Lo-Fi Story",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3548580/2c7a564c618bbfb933436be119f0f8cb040bae4b/header_292x136.jpg?t=1796201229",
-      "desc": "Live -35% $11.99 $7.79 35% off. $11.99 normally, discounted to $7.79 Recommended March 7 Mod ภาษาไทย Chill with You : Lo-Fi Story\nโหลดได้ที่ : sites.google.com/view/mercenarytranslator\nหรือ www.nexusmods.com/chillwithyoulofistory/mods/17\nหรือ thai-mod-retirement.pages.dev",
+      "desc": "Live $11.99 Recommended March 7 Mod ภาษาไทย Chill with You : Lo-Fi Story\nโหลดได้ที่ : sites.google.com/view/mercenarytranslator\nหรือ www.nexusmods.com/chillwithyoulofistory/mods/17\nหรือ thai-mod-retirement.pages.dev",
       "url": "https://google.com/view/mercenarytranslator",
       "type": "RecommendedMarch 7",
       "price": "ฟรี / Mod"
@@ -8276,7 +8339,7 @@
       "appid": "752590",
       "name": "A Plague Tale: Innocence",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/header_292x136.jpg?t=1784712345",
-      "desc": "-75% $69.99 $17.49 75% off. $69.99 normally, discounted to $17.49 Recommended March 3 Mod ภาษาไทย A Plague Tale: Innocence\nโหลดได้ที่ : https://easymods.dev",
+      "desc": "$39.99 Recommended March 3 Mod ภาษาไทย A Plague Tale: Innocence\nโหลดได้ที่ : https://easymods.dev",
       "url": "https://easymods.dev",
       "type": "RecommendedMarch 3",
       "price": "ฟรี / Mod"
@@ -8374,7 +8437,7 @@
     {
       "appid": "2499860",
       "name": "DRAGON QUEST VII Reimagined",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2499860/ea0c655407c078a8994b7e91256c79d90169133a/header_292x136.jpg?t=1785474787",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2499860/ea0c655407c078a8994b7e91256c79d90169133a/header_292x136.jpg?t=1796383556",
       "desc": "$59.99 Recommended February 12 Mod ภาษาไทย DRAGON QUEST VII Reimagined\nโหลดได้ที่ : www.nexusmods.com/dragonquest7reimagined/mods/32\nหรือพากย์ไทย www.nexusmods.com/dragonquest7reimagined/mods/67 Watch the full review [youtu.be]",
       "url": "https://www.nexusmods.com/dragonquest7reimagined/mods/32",
       "type": "RecommendedFebruary 12",
@@ -8537,7 +8600,7 @@
       "appid": "968870",
       "name": "Close To The Sun",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/968870/68c9b9586b9ccf71098ffa9190098d5e10f61c36/header_292x136.jpg?t=1793720351",
-      "desc": "$19.99 Recommended December 17, 2025 Mod ภาษาไทย Close To The Sun\nโหลดได้ที่ : sites.google.com/view/mistertime",
+      "desc": "-83% $19.99 $3.39 83% off. $19.99 normally, discounted to $3.39 Recommended December 17, 2025 Mod ภาษาไทย Close To The Sun\nโหลดได้ที่ : sites.google.com/view/mistertime",
       "url": "https://google.com/view/mistertime",
       "type": "RecommendedDecember 17, 2025",
       "price": "ฟรี / Mod"
@@ -8573,7 +8636,7 @@
       "appid": "3564740",
       "name": "Where Winds Meet",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_292x136_alt_assets_11.jpg?t=1794552485",
-      "desc": "Free To Play Recommended November 21, 2025 Mod ภาษาไทย Where Winds Meet\nโหลดได้ที่ : www.xmodhub.com/th Watch the full review [www.youtube.com]",
+      "desc": "Live Free To Play Recommended November 21, 2025 Mod ภาษาไทย Where Winds Meet\nโหลดได้ที่ : www.xmodhub.com/th Watch the full review [www.youtube.com]",
       "url": "https://www.xmodhub.com/th",
       "type": "RecommendedNovember 21, 2025",
       "price": "ฟรี / Mod"
@@ -8582,7 +8645,7 @@
       "appid": "1134700",
       "name": "Wild Terra 2: New Lands",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1134700/4d16c9087b2bfe12d7fa8176ef084631e00761d6/header_292x136_alt_assets_11.jpg?t=1793623567",
-      "desc": "$39.99 Recommended November 21, 2025 Mod ภาษาไทย Wild Terra 2 New Lands\nโหลดได้ที่ : sites.google.com/view/modthaiyaklongplae",
+      "desc": "Live $39.99 Recommended November 21, 2025 Mod ภาษาไทย Wild Terra 2 New Lands\nโหลดได้ที่ : sites.google.com/view/modthaiyaklongplae",
       "url": "https://google.com/view/modthaiyaklongplae",
       "type": "RecommendedNovember 21, 2025",
       "price": "ฟรี / Mod"
@@ -8698,7 +8761,7 @@
     {
       "appid": "3633250",
       "name": "Junji Ito Maniac: An Infinite Gaol",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3633250/df13e848370ffc44aa190191d6e587c7ebf18fe0/header_292x136.jpg?t=1762998552",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3633250/df13e848370ffc44aa190191d6e587c7ebf18fe0/header_292x136.jpg?t=1796376960",
       "desc": "$11.99 Recommended October 27, 2025 Mod ภาษาไทย Junji Ito Maniac: An Infinite Gaol\nโหลดได้ที่ : www.nexusmods.com/junjiitomaniacaninfinitegoal/mods/1\nหรือ sites.google.com/view/mistertime Watch the full review [www.youtube.com]",
       "url": "https://www.nexusmods.com/junjiitomaniacaninfinitegoal/mods/1",
       "type": "RecommendedOctober 27, 2025",
@@ -8825,7 +8888,7 @@
       "appid": "1941540",
       "name": "Mafia: The Old Country",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/d06980bb8f41737ca68da8eed40079347db09c84/header_292x136.jpg?t=1788898865",
-      "desc": "-40% $49.99 $29.99 40% off. $49.99 normally, discounted to $29.99 Recommended August 23, 2025 Mod ภาษาไทย Mafia The Old Country\nโหลดได้ที่ : patreon.com/EASYMOD \nหรือ sites.google.com/view/modthaiyaklongplae",
+      "desc": "-40% $64.99 $38.99 40% off. $64.99 normally, discounted to $38.99 Recommended August 23, 2025 Mod ภาษาไทย Mafia The Old Country\nโหลดได้ที่ : patreon.com/EASYMOD \nหรือ sites.google.com/view/modthaiyaklongplae",
       "url": "https://patreon.com/EASYMOD",
       "type": "RecommendedAugust 23, 2025",
       "price": "ฟรี / Mod"
@@ -8897,7 +8960,7 @@
       "appid": "668580",
       "name": "Atomic Heart",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/668580/header_292x136.jpg?t=1786632138",
-      "desc": "-80% $59.99 $11.99 80% off. $59.99 normally, discounted to $11.99 Recommended June 14, 2025 Mod ภาษาไทยเกม Atomic Heart\nโหลดได้ที่ : https://www.info-meawtion.com",
+      "desc": "$59.99 Recommended June 14, 2025 Mod ภาษาไทยเกม Atomic Heart\nโหลดได้ที่ : https://www.info-meawtion.com",
       "url": "https://www.info-meawtion.com",
       "type": "RecommendedJune 14, 2025",
       "price": "ฟรี / Mod"
@@ -8924,7 +8987,7 @@
       "appid": "2104890",
       "name": "RoadCraft",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2104890/header_292x136.jpg?t=1793725507",
-      "desc": "-50% $39.99 $19.99 50% off. $39.99 normally, discounted to $19.99 Recommended June 7, 2025 Mod ภาษาไทย Roadcraft \nโหลดได้ที่ : patreon.com/EASYMOD",
+      "desc": "$39.99 Recommended June 7, 2025 Mod ภาษาไทย Roadcraft \nโหลดได้ที่ : patreon.com/EASYMOD",
       "url": "https://patreon.com/EASYMOD",
       "type": "RecommendedJune 7, 2025",
       "price": "ฟรี / Mod"
@@ -9122,7 +9185,7 @@
       "appid": "1954160",
       "name": "To Pixelia",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1954160/777c070fbbf186cb70d3374c5d6e0a8081c1e349/header_292x136.jpg?t=1780153884",
-      "desc": "-50% $14.99 $7.49 50% off. $14.99 normally, discounted to $7.49 Recommended May 3, 2025 Mod ภาษาไทย To Pixelia\nโหลดได้ที่ : www.nexusmods.com/topixelia/mods/1",
+      "desc": "$14.99 Recommended May 3, 2025 Mod ภาษาไทย To Pixelia\nโหลดได้ที่ : www.nexusmods.com/topixelia/mods/1",
       "url": "https://www.nexusmods.com/topixelia/mods/1",
       "type": "RecommendedMay 3, 2025",
       "price": "ฟรี / Mod"
@@ -9130,7 +9193,7 @@
     {
       "appid": "524220",
       "name": "NieR:Automata™",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/header_292x136.jpg?t=1793890935",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/header_292x136.jpg?t=1796386144",
       "desc": "$39.99 Recommended May 2, 2025 Mod ภาษาไทย NieR Automata\nโหลดได้ที่ : www.nexusmods.com/nierautomata/mods/716\nหรือ sites.google.com/view/mistertime/thai-mod\nแปลโดย : MisterTime\nไฟล์ม็อดโดย : NoØnetranslator | ฝึกแปลจนโปร",
       "url": "https://www.nexusmods.com/nierautomata/mods/716",
       "type": "RecommendedMay 2, 2025",
@@ -9265,7 +9328,7 @@
     {
       "appid": "2891120",
       "name": "Mad Smartphone Tycoon",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2891120/header_292x136.jpg?t=1796292734",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2891120/header_292x136.jpg?t=1796402252",
       "desc": "$11.99 Recommended April 24, 2025 Mod ภาษาไทย Mad Smartphone Tycoon\nโหลดได้ที่ : sites.google.com/view/modthaiyaklongplae",
       "url": "https://google.com/view/modthaiyaklongplae",
       "type": "RecommendedApril 24, 2025",
@@ -9617,7 +9680,7 @@
       "appid": "2646460",
       "name": "Soulmask",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2646460/8580b9d3a4f484c8e865a51c89c8307521716151/header_292x136.jpg?t=1794366233",
-      "desc": "$29.99 Recommended November 15, 2024 Mod ภาษาไทย Soulmask\nโหลดได้ที่ : sites.google.com/view/modthaiyaklongplae",
+      "desc": "$29.99 Recommended November 15, 2024 Mod ภาษาไทย Soulmask\nโหลดได้ที่ : sites.google.com/view/modthaiyaklongplae\nหรือ steamcommunity.com/sharedfiles/filedetails/?id=3846966930",
       "url": "https://google.com/view/modthaiyaklongplae",
       "type": "RecommendedNovember 15, 2024",
       "price": "ฟรี / Mod"
@@ -9671,7 +9734,7 @@
       "appid": "2807150",
       "name": "Worshippers of Cthulhu",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807150/0c52ed90d8f031ab1d70e5931a1b293315488e20/header_292x136.jpg?t=1778858937",
-      "desc": "-50% $24.99 $12.49 50% off. $24.99 normally, discounted to $12.49 Recommended October 22, 2024 Mod ภาษาไทย Worshippers of Cthulhu\nโหลดได้ที่ : sites.google.com/view/modthaiyaklongplae",
+      "desc": "$24.99 Recommended October 22, 2024 Mod ภาษาไทย Worshippers of Cthulhu\nโหลดได้ที่ : sites.google.com/view/modthaiyaklongplae",
       "url": "https://google.com/view/modthaiyaklongplae",
       "type": "RecommendedOctober 22, 2024",
       "price": "ฟรี / Mod"
@@ -9760,7 +9823,7 @@
     {
       "appid": "2552450",
       "name": "KINGDOM HEARTS III + Re Mind (DLC)",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2552450/header_292x136.jpg?t=1791479434",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2552450/header_292x136.jpg?t=1796385917",
       "desc": "$39.99 Recommended September 11, 2024 Mod ภาษาไทย Kingdom Hearts III\nโหลดได้ที่ : https://www.nexusmods.com/kingdomhearts3/mods/2251\nหรือ https://sites.google.com/view/mistertime/thai-mod\nแปลโดย : MisterTime\nไฟล์ม็อดโดย : NoØnetranslator",
       "url": "https://www.nexusmods.com/kingdomhearts3/mods/2251",
       "type": "RecommendedSeptember 11, 2024",
@@ -10121,7 +10184,7 @@
       "appid": "1273100",
       "name": "Builders of Greece",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1273100/fd93182e6ba9e037ae1793246cb46b783eed4790/header_292x136.jpg?t=1786627217",
-      "desc": "$19.99 Recommended May 18, 2024 Mod ภาษาไทย Builders of Greece\nโหลดได้ที่ : https://sites.google.com/view/modthaiyaklongplae",
+      "desc": "-77% $19.99 $4.59 77% off. $19.99 normally, discounted to $4.59 Recommended May 18, 2024 Mod ภาษาไทย Builders of Greece\nโหลดได้ที่ : https://sites.google.com/view/modthaiyaklongplae",
       "url": "https://sites.google.com/view/modthaiyaklongplae",
       "type": "RecommendedMay 18, 2024",
       "price": "ฟรี / Mod"
@@ -10219,7 +10282,7 @@
     {
       "appid": "1812450",
       "name": "Bellwright",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1812450/header_292x136.jpg?t=1786637342",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1812450/header_292x136.jpg?t=1796415526",
       "desc": "-34% $29.99 $19.79 34% off. $29.99 normally, discounted to $19.79 Recommended May 10, 2024 Mod ภาษาไทย Bellwright\nโหลดได้ : https://sites.google.com/view/modthaiyaklongplae",
       "url": "https://sites.google.com/view/modthaiyaklongplae",
       "type": "RecommendedMay 10, 2024",
@@ -10229,7 +10292,7 @@
       "appid": "1128920",
       "name": "EVERSPACE™ 2",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1128920/bb6d0273bdc984a934a216db1425e21b44077cef/header_292x136.jpg?t=1783351221",
-      "desc": "$49.99 Recommended May 10, 2024 Mod ภาษาไทย EVERSPACE 2\nโหลดได้ที่ : https://sites.google.com/view/modthaiyaklongplae",
+      "desc": "Live $49.99 Recommended May 10, 2024 Mod ภาษาไทย EVERSPACE 2\nโหลดได้ที่ : https://sites.google.com/view/modthaiyaklongplae",
       "url": "https://sites.google.com/view/modthaiyaklongplae",
       "type": "RecommendedMay 10, 2024",
       "price": "ฟรี / Mod"
@@ -10238,7 +10301,7 @@
       "appid": "1592110",
       "name": "Spirit of the Island",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1592110/06b6fc557b1b7ba36b610e93a6d59e220634e0a5/header_292x136.jpg?t=1793869269",
-      "desc": "-88% $14.99 $1.79 88% off. $14.99 normally, discounted to $1.79 Recommended May 10, 2024 Mod ภาษาไทย Spirit of the Island\nโหลดได้ที่ : https://sites.google.com/view/modthaiyaklongplae",
+      "desc": "$14.99 Recommended May 10, 2024 Mod ภาษาไทย Spirit of the Island\nโหลดได้ที่ : https://sites.google.com/view/modthaiyaklongplae",
       "url": "https://sites.google.com/view/modthaiyaklongplae",
       "type": "RecommendedMay 10, 2024",
       "price": "ฟรี / Mod"
@@ -10553,7 +10616,7 @@
       "appid": "1283410",
       "name": "Tails of Iron",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1283410/header_292x136.jpg?t=1737877432",
-      "desc": "-88% $24.99 $2.99 88% off. $24.99 normally, discounted to $2.99 Recommended February 1, 2024 Mod เกมภาษาไทย Tails of Iron\nโหลดได้ที่ : https://sites.google.com/view/madamrose",
+      "desc": "$24.99 Recommended February 1, 2024 Mod เกมภาษาไทย Tails of Iron\nโหลดได้ที่ : https://sites.google.com/view/madamrose",
       "url": "https://sites.google.com/view/madamrose",
       "type": "RecommendedFebruary 1, 2024",
       "price": "ฟรี / Mod"
@@ -10570,7 +10633,7 @@
     {
       "appid": "1623730",
       "name": "Palworld",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/6912f19c43a95ff5fe514eedd35e68bf12335459/header_292x136.jpg?t=1795746183",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header_292x136.jpg?t=1796374668",
       "desc": "-30% $29.99 $20.99 30% off. $29.99 normally, discounted to $20.99 Recommended January 25, 2024 Mod ภาษาไทย Palworld\nโหลดได้ที่ : https://www.nexusmods.com/palworld/mods/62\nนำไฟล์ \"Pal-Windows_TH-Artdekdok_P.pak\" จากไฟล์ที่ได้มาใส่ในโฟลเดอร์เกม \"Palworld\\Pal\\Content\\Paks\" Watch the full review [www.youtube.com]",
       "url": "https://www.nexusmods.com/palworld/mods/62",
       "type": "RecommendedJanuary 25, 2024",
@@ -10688,7 +10751,7 @@
       "appid": "2206210",
       "name": "GYLT",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2206210/header_292x136.jpg?t=1796302541",
-      "desc": "$19.99 Recommended November 25, 2023 Mod ภาษาไทย GYLT\nโหลดได้ที่ : https://www.nexusmods.com/gylt/mods/3\nแปลโดย : https://sites.google.com/view/artdekdok\nนำไฟล์ \"Gylt_TH-Artdekdok_P.pak\" วางไว้ในโฟลเดอร์ \"Gylt\\Content\\Paks\"",
+      "desc": "-33% $19.99 $13.39 33% off. $19.99 normally, discounted to $13.39 Recommended November 25, 2023 Mod ภาษาไทย GYLT\nโหลดได้ที่ : https://www.nexusmods.com/gylt/mods/3\nแปลโดย : https://sites.google.com/view/artdekdok\nนำไฟล์ \"Gylt_TH-Artdekdok_P.pak\" วางไว้ในโฟลเดอร์ \"Gylt\\Content\\Paks\"",
       "url": "https://www.nexusmods.com/gylt/mods/3",
       "type": "RecommendedNovember 25, 2023",
       "price": "ฟรี / Mod"
@@ -11048,7 +11111,7 @@
       "appid": "837470",
       "name": "Untitled Goose Game",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/837470/header_292x136.jpg?t=1699052664",
-      "desc": "-60% $19.99 $7.99 60% off. $19.99 normally, discounted to $7.99 Recommended April 13, 2023 Mod ภาาาไทย Untitled Goose Game\nโหลดได้ที่ : https://www.translationsthaithai.com\nนำไฟล์ม็อดใส่ในโฟลเดอร์นี้ Untitled_Data\nตั้งค่า เลือกเป็นภาษาไทย",
+      "desc": "$19.99 Recommended April 13, 2023 Mod ภาาาไทย Untitled Goose Game\nโหลดได้ที่ : https://www.translationsthaithai.com\nนำไฟล์ม็อดใส่ในโฟลเดอร์นี้ Untitled_Data\nตั้งค่า เลือกเป็นภาษาไทย",
       "url": "https://www.translationsthaithai.com",
       "type": "RecommendedApril 13, 2023",
       "price": "ฟรี / Mod"
@@ -11219,7 +11282,7 @@
       "appid": "428660",
       "name": "Deliver Us The Moon",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/428660/e7b4937585969091d5a986edb8aaa0d191c1fca3/header_292x136.jpg?t=1794505192",
-      "desc": "$24.99 Recommended January 1, 2023 Mod ภาษาไทย Deliver Us The Moon\nโหลดได้ที่ : https://sites.google.com/view/artdekdok\nhttps://www.nexusmods.com/deliverusthemoon/mods/2\nนำไฟล์ MoonMan_Thai-by-Artdekdok_P.pak ใส่ลงในโฟลเดอร์ Paks",
+      "desc": "-82% $24.99 $4.49 82% off. $24.99 normally, discounted to $4.49 Recommended January 1, 2023 Mod ภาษาไทย Deliver Us The Moon\nโหลดได้ที่ : https://sites.google.com/view/artdekdok\nhttps://www.nexusmods.com/deliverusthemoon/mods/2\nนำไฟล์ MoonMan_Thai-by-Artdekdok_P.pak ใส่ลงในโฟลเดอร์ Paks",
       "url": "https://sites.google.com/view/artdekdok",
       "type": "RecommendedJanuary 1, 2023",
       "price": "ฟรี / Mod"
@@ -11236,7 +11299,7 @@
     {
       "appid": "1462040",
       "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header_292x136.jpg?t=1789446715",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header_292x136.jpg?t=1796384219",
       "desc": "$39.99 Recommended December 31, 2022 Mod ภาษาไทย พากย์ไทย Final Fantasy VII Remake\nโหลดได้ที่ : www.nexusmods.com/finalfantasy7remake/mods/1256\nและ www.nexusmods.com/finalfantasy7remake/mods/2134 Watch the full review [www.youtube.com]",
       "url": "https://www.nexusmods.com/finalfantasy7remake/mods/1256",
       "type": "RecommendedDecember 31, 2022",
@@ -11255,7 +11318,7 @@
       "appid": "1338770",
       "name": "Sniper Ghost Warrior Contracts 2",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1338770/header_292x136.jpg?t=1747413239",
-      "desc": "-90% $39.99 $3.99 90% off. $39.99 normally, discounted to $3.99 Recommended December 27, 2022 Mod ภาษาไทย Sniper Ghost Warrior Contracts 2\nโหลดได้ที่ : https://www.nexusmods.com/sniperghostwarriorcontracts2/mods/8\nนำ Folder ชื่อ Localization ไปวางไว้ที่ common\\sniper ghost warrior contracts 2 Watch the full review [www.youtube.com]",
+      "desc": "$39.99 Recommended December 27, 2022 Mod ภาษาไทย Sniper Ghost Warrior Contracts 2\nโหลดได้ที่ : https://www.nexusmods.com/sniperghostwarriorcontracts2/mods/8\nนำ Folder ชื่อ Localization ไปวางไว้ที่ common\\sniper ghost warrior contracts 2 Watch the full review [www.youtube.com]",
       "url": "https://www.nexusmods.com/sniperghostwarriorcontracts2/mods/8",
       "type": "RecommendedDecember 27, 2022",
       "price": "ฟรี / Mod"
@@ -11381,7 +11444,7 @@
       "appid": "1307690",
       "name": "The Darkest Tales",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307690/header_292x136.jpg?t=1784577828",
-      "desc": "$19.99 Recommended November 9, 2022 Mod ภาษาไทย The Darkest Tales\nโหลดได้ที่ : https://sites.google.com/view/artdekdok\nนำโฟลเดอร์ DarkestTales_Data ใส่ลงในโฟลเดอร์เกม",
+      "desc": "-75% $19.99 $4.99 75% off. $19.99 normally, discounted to $4.99 Recommended November 9, 2022 Mod ภาษาไทย The Darkest Tales\nโหลดได้ที่ : https://sites.google.com/view/artdekdok\nนำโฟลเดอร์ DarkestTales_Data ใส่ลงในโฟลเดอร์เกม",
       "url": "https://sites.google.com/view/artdekdok",
       "type": "RecommendedNovember 9, 2022",
       "price": "ฟรี / Mod"
@@ -11534,7 +11597,7 @@
       "appid": "1664220",
       "name": "TRAIL OUT",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1664220/header_292x136.jpg?t=1788822245",
-      "desc": "-60% $19.99 $7.99 60% off. $19.99 normally, discounted to $7.99 Recommended September 10, 2022 Mod ภาษาไทย เกม TRAIL OUT\nโหลดได้ที่ : https://www.nexusmods.com/trailout/mods/1\nแปลโดย : https://sites.google.com/view/artdekdok/",
+      "desc": "$19.99 Recommended September 10, 2022 Mod ภาษาไทย เกม TRAIL OUT\nโหลดได้ที่ : https://www.nexusmods.com/trailout/mods/1\nแปลโดย : https://sites.google.com/view/artdekdok/",
       "url": "https://www.nexusmods.com/trailout/mods/1",
       "type": "RecommendedSeptember 10, 2022",
       "price": "ฟรี / Mod"
@@ -11606,7 +11669,7 @@
       "appid": "629820",
       "name": "Maneater",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/629820/header_292x136.jpg?t=1789673023",
-      "desc": "-85% $39.99 $5.99 85% off. $39.99 normally, discounted to $5.99 Recommended July 25, 2022 Mod ภาษาไทย Maneater\nโหลดได้ที่ : www.nexusmods.com/maneater/mods/6\nแปลโดย sites.google.com/view/ni-touchzz Watch the full review [www.youtube.com]",
+      "desc": "$39.99 Recommended July 25, 2022 Mod ภาษาไทย Maneater\nโหลดได้ที่ : www.nexusmods.com/maneater/mods/6\nแปลโดย sites.google.com/view/ni-touchzz Watch the full review [www.youtube.com]",
       "url": "https://www.nexusmods.com/maneater/mods/6",
       "type": "RecommendedJuly 25, 2022",
       "price": "ฟรี / Mod"
@@ -11615,7 +11678,7 @@
       "appid": "973580",
       "name": "Sniper Ghost Warrior Contracts",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/973580/header_292x136.jpg?t=1741954017",
-      "desc": "-90% $29.99 $2.99 90% off. $29.99 normally, discounted to $2.99 Recommended July 24, 2022 Mod ภาษาไทย Sniper Ghost Warrior Contracts\n- แปลซับไตเติ้ล 100 %\nเพจแปลเกมยามเย็น @translate.evening\nนำ Localization ไปไว้ที่ติดตั้งเกม\ndrive.google.com/file/d/1HamqhPJsUy92B13XEVByYK8LZC7xzwqQ Watch the full review [www.youtube.com]",
+      "desc": "$29.99 Recommended July 24, 2022 Mod ภาษาไทย Sniper Ghost Warrior Contracts\n- แปลซับไตเติ้ล 100 %\nเพจแปลเกมยามเย็น @translate.evening\nนำ Localization ไปไว้ที่ติดตั้งเกม\ndrive.google.com/file/d/1HamqhPJsUy92B13XEVByYK8LZC7xzwqQ Watch the full review [www.youtube.com]",
       "url": "https://google.com/file/d/1HamqhPJsUy92B13XEVByYK8LZC7xzwqQ",
       "type": "RecommendedJuly 24, 2022",
       "price": "ฟรี / Mod"
@@ -11677,7 +11740,7 @@
     {
       "appid": "921570",
       "name": "OCTOPATH TRAVELER™",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/921570/header_292x136.jpg?t=1785812096",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/921570/header_292x136.jpg?t=1796386209",
       "desc": "$59.99 Recommended July 9, 2022 Mod ภาษาไทย OCTOPATH TRAVELER\nโหลดได้ที่ : https://sites.google.com/view/madamrose Watch the full review [www.youtube.com]",
       "url": "https://sites.google.com/view/madamrose",
       "type": "RecommendedJuly 9, 2022",
@@ -11912,7 +11975,7 @@
       "appid": "793460",
       "name": "112 Operator",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/793460/70a6ea2dae4c05cc1760189e87004608f1bc2f93/header_292x136.jpg?t=1794824134",
-      "desc": "$24.99 Recommended April 23, 2022 Mod ภาษาไทย 112 OPERATOR\nโหลดได้ที่ : https://sites.google.com/view/modthaiyaklongplae Watch the full review [www.youtube.com]",
+      "desc": "-80% $24.99 $4.99 80% off. $24.99 normally, discounted to $4.99 Recommended April 23, 2022 Mod ภาษาไทย 112 OPERATOR\nโหลดได้ที่ : https://sites.google.com/view/modthaiyaklongplae Watch the full review [www.youtube.com]",
       "url": "https://sites.google.com/view/modthaiyaklongplae",
       "type": "RecommendedApril 23, 2022",
       "price": "ฟรี / Mod"
@@ -11939,7 +12002,7 @@
       "appid": "515960",
       "name": "Martha Is Dead",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/515960/fdea1161a91f30d4b181b0e875986d6366e5a776/header_292x136.jpg?t=1793382691",
-      "desc": "$29.99 Recommended April 23, 2022 Mod ซับไตเติลภาษาไทยสำหรับ Martha is Dead\nโหลดได้ที่ : https://drive.google.com/file/d/1KGFVpvmjOlknNaHlkXDszB1fEX4-t3Hx Watch the full review [www.youtube.com]",
+      "desc": "-75% $29.99 $7.49 75% off. $29.99 normally, discounted to $7.49 Recommended April 23, 2022 Mod ซับไตเติลภาษาไทยสำหรับ Martha is Dead\nโหลดได้ที่ : https://drive.google.com/file/d/1KGFVpvmjOlknNaHlkXDszB1fEX4-t3Hx Watch the full review [www.youtube.com]",
       "url": "https://drive.google.com/file/d/1KGFVpvmjOlknNaHlkXDszB1fEX4-t3Hx",
       "type": "RecommendedApril 23, 2022",
       "price": "ฟรี / Mod"
@@ -11957,7 +12020,7 @@
       "appid": "368070",
       "name": "Sniper Ghost Warrior 3",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368070/header_292x136.jpg?t=1728377817",
-      "desc": "-90% $19.99 $1.99 90% off. $19.99 normally, discounted to $1.99 Recommended April 1, 2022 Mod ภาษาไทย เพจ แปลเกมยามเย็น\nโหลดได้ที่ : www.nexusmods.com/sniperghostwarrior3/mods/5 Watch the full review [www.youtube.com]",
+      "desc": "$19.99 Recommended April 1, 2022 Mod ภาษาไทย เพจ แปลเกมยามเย็น\nโหลดได้ที่ : www.nexusmods.com/sniperghostwarrior3/mods/5 Watch the full review [www.youtube.com]",
       "url": "https://www.nexusmods.com/sniperghostwarrior3/mods/5",
       "type": "RecommendedApril 1, 2022",
       "price": "ฟรี / Mod"
@@ -12037,7 +12100,7 @@
     {
       "appid": "1129580",
       "name": "Medieval Dynasty",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1129580/header_292x136.jpg?t=1796224892",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1129580/header_292x136.jpg?t=1796381903",
       "desc": "-50% $34.99 $17.49 50% off. $34.99 normally, discounted to $17.49 Recommended February 11, 2022 Medieval Dynasty Mod ภาษาไทย\nดาวน์โหลดม็อด: https://sites.google.com/view/layzitranslator\nม็อดเป็นแบบ Launcher ที่ใช้การอัพเดตอัตโนมัติเมื่อมีการอัพเดท\nไม่จำเป็นต้องดาวน์โหลดใหม่ Watch the full review [www.youtube.com]",
       "url": "https://sites.google.com/view/layzitranslator",
       "type": "RecommendedFebruary 11, 2022",
@@ -12119,7 +12182,7 @@
       "appid": "294100",
       "name": "RimWorld",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header_292x136.jpg?t=1782756789",
-      "desc": "-20% $34.99 $27.99 20% off. $34.99 normally, discounted to $27.99 Recommended December 9, 2021 RimWorld mod ภาษาไทย\nโหลดได้ที่ : steamcommunity.com/sharedfiles/filedetails/?id=933972689\nหรือ steamcommunity.com/workshop/filedetails/?id=3825099673 Watch the full review [www.youtube.com]",
+      "desc": "$34.99 Recommended December 9, 2021 RimWorld mod ภาษาไทย\nโหลดได้ที่ : steamcommunity.com/sharedfiles/filedetails/?id=933972689\nหรือ steamcommunity.com/workshop/filedetails/?id=3825099673 Watch the full review [www.youtube.com]",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=933972689",
       "type": "RecommendedDecember 9, 2021",
       "price": "ฟรี / Mod"
@@ -12524,7 +12587,7 @@
       "appid": "1030840",
       "name": "Mafia: Definitive Edition",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030840/header_292x136.jpg?t=1786727529",
-      "desc": "-80% $39.99 $7.99 80% off. $39.99 normally, discounted to $7.99 Recommended March 8, 2021 ม็อดภาษาไทย Mafia: Definitive Edition\nโหลดได้ที่ : www.easymods.org Watch the full review [www.youtube.com]",
+      "desc": "$39.99 Recommended March 8, 2021 ม็อดภาษาไทย Mafia: Definitive Edition\nโหลดได้ที่ : www.easymods.org Watch the full review [www.youtube.com]",
       "url": "https://www.easymods.org",
       "type": "RecommendedMarch 8, 2021",
       "price": "ฟรี / Mod"
@@ -12614,7 +12677,7 @@
       "appid": "675010",
       "name": "MudRunner",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/675010/header_292x136.jpg?t=1784714181",
-      "desc": "-80% $19.99 $3.99 80% off. $19.99 normally, discounted to $3.99 Recommended December 27, 2020 ม็อดโดย artdekdok \nhttps://www.nexusmods.com/spintires/mods/19\ncopy \"Artdekdok.thai\" และ \"haetten.ttf\" ไปที่โฟลเดอร์เกม\nเพิ่ม <MediaPath Path=\"Artdekdok.thai\" /> ลงไปบนบรรทัด \"MediaPath\" อื่น กดเซฟ",
+      "desc": "$19.99 Recommended December 27, 2020 ม็อดโดย artdekdok \nhttps://www.nexusmods.com/spintires/mods/19\ncopy \"Artdekdok.thai\" และ \"haetten.ttf\" ไปที่โฟลเดอร์เกม\nเพิ่ม <MediaPath Path=\"Artdekdok.thai\" /> ลงไปบนบรรทัด \"MediaPath\" อื่น กดเซฟ",
       "url": "https://www.nexusmods.com/spintires/mods/19",
       "type": "RecommendedDecember 27, 2020",
       "price": "ฟรี / Mod"
@@ -12740,7 +12803,7 @@
       "appid": "382560",
       "name": "Hot Lava",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/382560/header_292x136.jpg?t=1781206854",
-      "desc": "$19.99 Recommended September 21, 2020 สำหรับใครที่เล่นเกม HOT LAVA อยู่\nสามารถเข้าไปโหลด Mod แปลไทยจาก Steam Workshop ได้เลย\nผู้แปล https://www.facebook.com/Ttranslationgame",
+      "desc": "-75% $19.99 $4.99 75% off. $19.99 normally, discounted to $4.99 Recommended September 21, 2020 สำหรับใครที่เล่นเกม HOT LAVA อยู่\nสามารถเข้าไปโหลด Mod แปลไทยจาก Steam Workshop ได้เลย\nผู้แปล https://www.facebook.com/Ttranslationgame",
       "url": "https://www.facebook.com/Ttranslationgame",
       "type": "RecommendedSeptember 21, 2020",
       "price": "ฟรี / Mod"
