@@ -1,6 +1,24 @@
 {
-  "total_count": 1480,
+  "total_count": 1482,
   "items": [
+    {
+      "appid": "1248130",
+      "name": "Farming Simulator 22",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1248130/7ff56320788fa4b1f46ac9a62ff955d3ef3f109c/header_292x136.jpg?t=1786456269",
+      "desc": "$19.99 Recommended December 12 Mod ภาษาไทย Farming Simulator 22\nโหลดได้ที่ : thai-mod-retirement.pages.dev",
+      "url": "https://thai-mod-retirement.page",
+      "type": "RecommendedDecember 12",
+      "price": "฿554.00"
+    },
+    {
+      "appid": "1198970",
+      "name": "I Am Jesus Christ",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1198970/header_292x136.jpg?t=1786657983",
+      "desc": "-30% $19.99 $13.99 30% off. $19.99 normally, discounted to $13.99 Recommended December 12 Mod ภาษาไทย I Am Jesus Christ\nโหลดได้ที่ : thai-mod-retirement.pages.dev",
+      "url": "https://thai-mod-retirement.page",
+      "type": "RecommendedDecember 12",
+      "price": "-30% ฿227.50"
+    },
     {
       "appid": "1289310",
       "name": "Helltaker",
@@ -904,7 +922,7 @@
     {
       "appid": "1477070",
       "name": "Depersonalization",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1477070/354923caf143ff8fc99746348d3190416618ed31/header_292x136.jpg?t=1797070439",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1477070/354923caf143ff8fc99746348d3190416618ed31/header_292x136.jpg?t=1797131956",
       "desc": "$19.99 Recommended November 28 Mod ภาษาไทย Depersonalization\nโหลดได้ที่ : thaimod.pages.dev",
       "url": "https://thaimod.page",
       "type": "RecommendedNovember 28",
@@ -994,7 +1012,7 @@
     {
       "appid": "4740930",
       "name": "Legend of Defenders",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4740930/4750650c77b00fab7a7393fac34d624e01e0de41/header_292x136.jpg?t=1796713380",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4740930/4750650c77b00fab7a7393fac34d624e01e0de41/header_292x136.jpg?t=1797163771",
       "desc": "$14.00 Recommended November 27 Mod ภาษาไทย Legend of Defenders\nโหลดได้ที่ : modthai-en0va.com",
       "url": "https://modthai-en0va.com",
       "type": "RecommendedNovember 27",
@@ -1790,7 +1808,7 @@
       "desc": "$19.99 Recommended November 13 Mod ภาษาไทย Sheltered 2\nโหลดได้ที่ : www.nexusmods.com/sheltered2/mods/24",
       "url": "https://www.nexusmods.com/sheltered2/mods/24",
       "type": "RecommendedNovember 13",
-      "price": "฿600.00"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "13500",
@@ -1799,7 +1817,7 @@
       "desc": "$9.99 Recommended November 13 Mod ภาษาไทย Prince of Persia: Warrior Within™\nโหลดได้ที่ : www.nexusmods.com/princeofpersiawarriorwithin/mods/55",
       "url": "https://www.nexusmods.com/princeofpersiawarriorwithin/mods/55",
       "type": "RecommendedNovember 13",
-      "price": "฿270.00"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "2459750",
@@ -2398,7 +2416,7 @@
     {
       "appid": "2121510",
       "name": "Tenebris Somnia",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2121510/61f3fb4ddb5387876aa498f621386e1d4442c219/header_292x136.jpg?t=1795318091",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2121510/61f3fb4ddb5387876aa498f621386e1d4442c219/header_292x136.jpg?t=1797131278",
       "desc": "$24.99 Recommended October 28 Mod ภาษาไทย Tenebris Somnia\nโหลดได้ที่ : www.nexusmods.com/tenebrissomnia/mods/10",
       "url": "https://www.nexusmods.com/tenebrissomnia/mods/10",
       "type": "RecommendedOctober 28",
@@ -3469,7 +3487,7 @@
     {
       "appid": "2828710",
       "name": "Valor Mortis",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2828710/62f6064a7f59aef836f5cb8931f8f55fd15c6d41/header_292x136_alt_assets_3.jpg?t=1796980657",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2828710/62f6064a7f59aef836f5cb8931f8f55fd15c6d41/header_292x136_alt_assets_3.jpg?t=1797162026",
       "desc": "-25% $39.99 $29.99 25% off. $39.99 normally, discounted to $29.99 Recommended October 14 Mod ภาษาไทย Valor Mortis\nโหลดได้ที่ : www.nexusmods.com/valormortis/mods/21",
       "url": "https://www.nexusmods.com/valormortis/mods/21",
       "type": "RecommendedOctober 14",
