@@ -1,6 +1,51 @@
 {
-  "total_count": 1518,
+  "total_count": 1523,
   "items": [
+    {
+      "appid": "1872680",
+      "name": "The Knight Witch",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1872680/header_292x136.jpg?t=1778532415",
+      "desc": "-90% $19.99 $1.99 90% off. $19.99 normally, discounted to $1.99 Recommended December 20 Mod ภาษาไทย The Knight Witch\nโหลดได้ที่ : thai-mod-retirement.pages.dev",
+      "url": "https://thai-mod-retirement.page",
+      "type": "RecommendedDecember 20",
+      "price": "-90% ฿60.00"
+    },
+    {
+      "appid": "537450",
+      "name": "ReCore: Definitive Edition",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/537450/header_292x136.jpg?t=1667851411",
+      "desc": "-75% $19.99 $4.99 75% off. $19.99 normally, discounted to $4.99 Recommended December 20 Mod ภาษาไทย ReCore: Definitive Edition\nโหลดได้ที่ : thai-mod-retirement.pages.dev",
+      "url": "https://thai-mod-retirement.page",
+      "type": "RecommendedDecember 20",
+      "price": "-75% ฿72.25"
+    },
+    {
+      "appid": "330390",
+      "name": "GRANDIA II HD Remaster",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/330390/header_292x136.jpg?t=1796669715",
+      "desc": "-50% $19.99 $9.99 50% off. $19.99 normally, discounted to $9.99 Recommended December 20 Mod ภาษาไทย GRANDIA II HD Remaster\nโหลดได้ที่ : stamp789.github.io/mee-game-kor-pla",
+      "url": "https://stamp789.github.io/mee-game-kor-pla",
+      "type": "RecommendedDecember 20",
+      "price": "-50% ฿184.50"
+    },
+    {
+      "appid": "555950",
+      "name": "Danganronpa Another Episode: Ultra Despair Girls",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/555950/header_292x136.jpg?t=1715701294",
+      "desc": "-80% $29.99 $5.99 80% off. $29.99 normally, discounted to $5.99 Recommended December 20 Mod ภาษาไทย Danganronpa Another Episode: Ultra Despair Girls\nโหลดได้ที่ : stamp789.github.io/mee-game-kor-pla",
+      "url": "https://stamp789.github.io/mee-game-kor-pla",
+      "type": "RecommendedDecember 20",
+      "price": "-80% ฿111.80"
+    },
+    {
+      "appid": "470310",
+      "name": "TROUBLESHOOTER: Abandoned Children",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/470310/header_292x136.jpg?t=1747107944",
+      "desc": "-75% $24.99 $6.24 75% off. $24.99 normally, discounted to $6.24 Recommended December 20 Mod ภาษาไทย TROUBLESHOOTER: Abandoned Children\nโหลดได้ที่ : stamp789.github.io/mee-game-kor-pla",
+      "url": "https://stamp789.github.io/mee-game-kor-pla",
+      "type": "RecommendedDecember 20",
+      "price": "-75% ฿123.75"
+    },
     {
       "appid": "3321460",
       "name": "Crimson Desert Enhanced",
@@ -1067,7 +1112,7 @@
       "appid": "3161310",
       "name": "Hela: of Mice & Magic",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header_292x136.jpg?t=1797515311",
-      "desc": "Live $29.99 Recommended December 2 Mod ภาษาไทย Hela: of Mice & Magic\nโหลดได้ที่ : matareal-modthai.vercel.app",
+      "desc": "$29.99 Recommended December 2 Mod ภาษาไทย Hela: of Mice & Magic\nโหลดได้ที่ : matareal-modthai.vercel.app",
       "url": "https://matareal-modthai.vercel.app",
       "type": "RecommendedDecember 2",
       "price": "฿729.00"
@@ -1156,7 +1201,7 @@
     {
       "appid": "3816120",
       "name": "Re2 I Rise Alone",
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3816120/984b15718fc643fbb82a97c5e43201a52bd4ee32/header_292x136.jpg?t=1797397078",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3816120/984b15718fc643fbb82a97c5e43201a52bd4ee32/header_292x136.jpg?t=1797760460",
       "desc": "-20% $8.99 $7.19 20% off. $8.99 normally, discounted to $7.19 Recommended November 30 Mod ภาษาไทย 重生2我独自逆袭 Re2 I Rise Alone\nโหลดได้ที่ : www.nexusmods.com/re2irisealone/mods/1",
       "url": "https://www.nexusmods.com/re2irisealone/mods/1",
       "type": "RecommendedNovember 30",
@@ -1409,8 +1454,8 @@
       "appid": "2701440",
       "name": "PARANORMASIGHT: The Mermaid's Curse",
       "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2701440/4a2259604c34507b0c5ced80c48c0c9900794cb6/header_292x136.jpg?t=1789527688",
-      "desc": "-35% $24.99 $16.24 35% off. $24.99 normally, discounted to $16.24 Recommended November 25 Mod ภาษาไทย PARANORMASIGHT: The Mermaid's Curse\nโหลดได้ที่ : www.mediafire.com/file/u1v9hgigsz1ahdq/PARANORMASIGHT_2_Thai_Mod.zip",
-      "url": "https://www.mediafire.com/file/u1v9hgigsz1ahdq/PARANORMASIGHT_2_Thai_Mod.zip",
+      "desc": "-35% $24.99 $16.24 35% off. $24.99 normally, discounted to $16.24 Recommended November 25 Mod ภาษาไทย PARANORMASIGHT: The Mermaid's Curse\nโหลดได้ที่ : www.mediafire.com/file/io9i9o01e1h4vqo/PARANORMASIGHT_2_thai_mod_1.2.zip",
+      "url": "https://www.mediafire.com/file/io9i9o01e1h4vqo/PARANORMASIGHT_2_thai_mod_1.2.zip",
       "type": "RecommendedNovember 25",
       "price": "-35% ฿507.00"
     },
@@ -1763,7 +1808,7 @@
       "desc": "-51% $0.99 $0.49 51% off. $0.99 normally, discounted to $0.49 Recommended November 20 Mod ภาษาไทย Waterpark Simulator\nโหลดได้ที่ : thai-mods.vercel.app",
       "url": "https://thai-mods.vercel.app",
       "type": "RecommendedNovember 20",
-      "price": "-50% ฿11.50"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "3562580",
@@ -1772,7 +1817,7 @@
       "desc": "-30% $29.99 $20.99 30% off. $29.99 normally, discounted to $20.99 Recommended November 20 Mod ภาษาไทย Agefield High: Rock the School\nโหลดได้ที่ : thai-mods.vercel.app",
       "url": "https://thai-mods.vercel.app",
       "type": "RecommendedNovember 20",
-      "price": "-30% ฿413.00"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "2523770",
@@ -1781,7 +1826,7 @@
       "desc": "-50% $19.99 $9.99 50% off. $19.99 normally, discounted to $9.99 Recommended November 20 Mod ภาษาไทย The Lord of the Rings: War in the North\nโหลดได้ที่ : thai-mods.vercel.app",
       "url": "https://thai-mods.vercel.app",
       "type": "RecommendedNovember 20",
-      "price": "-50% ฿200.00"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "2589500",
@@ -1790,7 +1835,7 @@
       "desc": "-34% $14.99 $9.89 34% off. $14.99 normally, discounted to $9.89 Recommended November 20 Mod ภาษาไทย Whisper of the House\nโหลดได้ที่ : thai-mods.vercel.app",
       "url": "https://thai-mods.vercel.app",
       "type": "RecommendedNovember 20",
-      "price": "-34% ฿207.90"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "1262580",
@@ -1799,7 +1844,7 @@
       "desc": "-85% $29.99 $4.49 85% off. $29.99 normally, discounted to $4.49 Recommended November 20 Mod ภาษาไทย Need for Speed™ Payback\nโหลดได้ที่ : thai-mod-retirement.pages.dev Watch the full review [youtu.be]",
       "url": "https://thai-mod-retirement.page",
       "type": "RecommendedNovember 20",
-      "price": "-85% ฿119.85"
+      "price": "ฟรี / Mod"
     },
     {
       "appid": "227300",
